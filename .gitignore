@@ -1,0 +1,22 @@
+# Build outputs and binaries
+bin/
+/wiredns
+*.exe
+*.out
+*.test
+
+# Coverage and temporary files
+coverage.out
+*.tmp
+*.swp
+*~
+
+# Runtime state and local data
+data/
+machines.json
+*.db
+
+# IDE / OS metadata
+.DS_Store
+.idea/
+.vscode/
