@@ -1,0 +1,24 @@
+server:
+  listen_address: "127.0.0.1:5353"
+  domain: "wiredns"
+  ttl: 60
+  request_timeout: "3s"
+  max_concurrent: 1024
+
+network:
+  subnet: "10.10.0.0/24"
+
+wireguard:
+  enabled: false
+  interface: "wg0"
+
+persistence:
+  enabled: true
+  state_file: "./data/machines.json"
+
+logging:
+  level: "info"
+
+tui:
+  refresh_interval: "2s"
+  event_history_limit: 100
